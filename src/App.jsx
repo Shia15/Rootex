@@ -6,6 +6,7 @@ import WhyRootex from "./components/WhyRootex.jsx";
 
 import SystemStatus from "./components/SystemStatus.jsx";
 import AccessPanel from "./components/AccessPanel.jsx";
+import PlasmodiumConsole from "./components/PlasmodiumConsole.jsx";
 
 export default function App() {
   return (
@@ -14,10 +15,8 @@ export default function App() {
       <main className="px-4 md:px-16 lg:px-32">
         <OrbHero />
         <Modules />
+        <PlasmodiumConsole />
         <WhyRootex />
-        <SystemStatus />
-        <AccessPanel />
-
         <SystemStatus />
         <AccessPanel />
         <footer className="text-center text-xs text-gray-500 mt-16 mb-4">
